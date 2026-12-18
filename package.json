@@ -21,7 +21,7 @@
     "framer-motion": "^11.2.10",
     "jsonwebtoken": "^9.0.2",
     "lucide-react": "^0.390.0",
-    "mongoose": "^8.4.1",
+    "mongoose": "^9.13.6",
     "next": "15.5.10",
     "next-themes": "^0.3.0",
     "react": "^18",
